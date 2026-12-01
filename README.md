@@ -1,3 +1,5 @@
+**Archived.** This repo is no longer maintained and uses outdated versions of .NET and Dapr. See [dapr-pub-sub-deep-dive](https://github.com/diagrid-labs/dapr-pub-sub-deep-dive) instead.
+
 # Dapr pub/sub using Solace Cloud
 
 In this demo, you'll run publisher and subscriber microservices locally, and send/receive messages using [Solace Cloud](https://solace.com/products/platform/cloud/), to demonstrate how Dapr enables a [publish-subscribe](https://docs.dapr.io/developing-applications/building-blocks/pubsub/) pattern.
